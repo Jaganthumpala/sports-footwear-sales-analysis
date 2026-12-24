@@ -1,48 +1,32 @@
 # sports-footwear-sales-analysis
 Sports footwear sales analysis: data cleaning in Excel, exploratory data analysis and a Power BI dashboard with insights on brands, regions, product categories and sales trends.
 
-# Real-World Data Cleaning and Analysis
+Global Sports Footwear Sales Analysis
 
-## Project Overview
+Data cleaning, exploratory data analysis (EDA) and a Power BI dashboard on sports footwear sales by brand, category, country and year.
 
-This project focuses on cleaning messy raw data, performing Exploratory Data Analysis (EDA), and developing an interactive dashboard using Power BI. It analyzes global sports footwear sales to understand performance by brand, region, product category, and time.
+Tools
 
-## Tools Used
+Microsoft Excel, Python, Power BI
 
-* Microsoft Excel
-* Python (for EDA)
-* Power BI
+Dataset
 
-## Project Workflow
+30,000 orders dated 2018 to 2026, covering 6 brands, 5 categories and 6 countries. The dates run to the end of 2026 and the figures are very evenly spread, so this is best treated as a practice dataset, not real market data.
 
-1. Collected and imported raw sports footwear sales data.
-2. Identified data quality issues.
-3. Cleaned and transformed the dataset using Excel.
-4. Performed Exploratory Data Analysis.
-5. Created an interactive Power BI dashboard.
-6. Analyzed the results and identified meaningful insights.
-
-## Project Structure
-
-* `DATA/` – Raw and cleaned datasets.
-* `EDA FILE/` – Exploratory Data Analysis files.
-* `excel/` – Excel cleaning workbook.
-* `power-bi/` – Power BI dashboard.
-
-## Key Insights
-
-* About 1.2M units sold, generating $500M in revenue and $150M in profit.
-* Nike and Adidas together account for over 60% of total revenue.
-* North America and Europe are the strongest markets for revenue and profit.
-* Running shoes are the highest-grossing product category.
-* Revenue and units sold show an overall upward trend.
-* Latin America and Africa offer room for expansion.
-
-## Skills Demonstrated
-
-Excel | Data Cleaning | EDA | Power BI | Data Visualization | Analytical Thinking
-
-## Conclusion
-
-This project demonstrates the process of transforming raw data into meaningful insights through data cleaning, exploratory analysis, and interactive dashboard development.
+Workflow
+Identified data quality issues in the raw data.
+Cleaned and transformed the data in Excel.
+Explored sales patterns.
+Built an interactive Power BI dashboard.
+Key Insights
+Total revenue was $9.08 million from 75,006 units.
+Revenue was evenly split across brands (16.4% to 17.2% each), with ASICS slightly ahead.
+Categories were also close: Lifestyle led at 20.3% and Gym was lowest at 19.5%.
+UAE had the highest revenue share (17.0%) and Pakistan the lowest (16.1%).
+Yearly revenue stayed roughly flat, between $0.97 million and $1.03 million.
+Project Structure
+DATA/: raw and cleaned datasets
+EDA FILE/: Python notebook
+DATA VISUALIZATION/: Power BI file
+Global-Sports-Footwear-Sales-Analysis-Report.pptx: report
 
